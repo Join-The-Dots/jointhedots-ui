@@ -285,10 +285,12 @@ ou — pour la ligne riche — `content`) devient focusable avec
 focus est `--jtd-primary`.
 
 Les lignes combinent une **taille** (`short` compacte / large riche :
-titre 14px, summary 12px) et un **habillage** via `variant` : `minimal`
-(défaut — survol en teinte douce, sélection et élément courant lus comme
-une fine barre d'accent sur une rangée teintée) ou `outlined` (survol en
-filet, sélection bordée sur trois côtés). Les accents lisent
+titre 14px, summary 12px) et un **habillage** via `variant` : `plain`
+(défaut — aucun effet de survol ; sélection et élément courant lus comme
+une fine barre d'accent sur une rangée teintée), `minimal` (idem, avec un
+survol en teinte douce) ou `outlined` (survol en filet, sélection bordée
+sur trois côtés). `Menu.Item`, `Menu.LargeItem` (sauf `variant` explicite)
+et les lignes empilées du `DrawerDock` sont `minimal`. Les accents lisent
 `--jtd-item-color` (défaut thème : `--jtd-primary`), redéfinissable sur
 un conteneur ; une décoration `shape` pose sa propre couleur sur l'anneau
 de l'icône. `textOverflow` : `wrap` (défaut) ou `truncate`

@@ -1,6 +1,6 @@
 /* Item rows combine a size flavor (short/large — geometry) with a variant
-   flavor (minimal/outlined — chrome). The variant owns hover and selection,
-   never the metrics. */
+   flavor (plain/minimal/outlined — chrome). The variant owns hover and
+   selection, never the metrics. */
 
 .jtd-item-short,
 .jtd-item-large {
@@ -144,14 +144,19 @@
     }
 }
 
-/* minimal: no box chrome — quiet hover shade, selection reads as a slim
-   accent bar on a tinted row. */
+/* plain and minimal: no box chrome, selection reads as a slim accent bar on
+   a tinted row; minimal adds a quiet hover shade. */
 .jtd-item-short.minimal,
 .jtd-item-large.minimal {
     &:hover {
         background-color: var(--jtd-hover);
     }
+}
 
+.jtd-item-short.plain,
+.jtd-item-large.plain,
+.jtd-item-short.minimal,
+.jtd-item-large.minimal {
     &.selected,
     &.current {
         background-color: color-mix(in srgb, var(--jtd-item-color), transparent 90%);

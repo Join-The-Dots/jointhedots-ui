@@ -192,7 +192,7 @@ function App() {
          <DemoConnectionCard onAction={setLastAction} />
       </Section>
 
-      <Section title="Items — minimal | outlined variants" hint="variant prop — same rows, quiet chrome vs boxed chrome">
+      <Section title="Items — plain | minimal | outlined variants" hint="variant prop — same rows, no hover vs quiet chrome vs boxed chrome">
          <DemoItems onAction={setLastAction} />
       </Section>
 
@@ -420,7 +420,7 @@ function DemoItems({ onAction }: { onAction: (msg: string) => void }) {
       { name: "Scratch org", icon: "bi:lightning-charge-fill[success]", summary: "expires in 21 days" },
    ]
    return <div className="items-demo">
-      {(["minimal", "outlined"] as const).map(variant => (
+      {(["plain", "minimal", "outlined"] as const).map(variant => (
          <ul className="items" key={variant}>
             {rows.map(row => (
                <ItemRowRich
