@@ -32,7 +32,7 @@ export class DrawerDock extends StackedDock {
                key={key}
                icon={panel.displayed.icon}
                name={panel.displayed.title ?? ""}
-               variant="minimal"
+               variant="shaded"
                onSelect={() => this.appendPanel(panel)}
             />
             : null)

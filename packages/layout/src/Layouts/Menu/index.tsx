@@ -91,13 +91,13 @@ function menuItemProps(props: MenuItemProps) {
 
 function MenuItem(props: MenuItemProps) {
    return <div className="jtd-menu-item" {...menuItemProps(props)}>
-      <ItemRowShort {...props} variant={props.variant ?? "minimal"} onActivate={undefined} onSelect={undefined} />
+      <ItemRowShort {...props} variant={props.variant ?? "shaded"} onActivate={undefined} onSelect={undefined} />
    </div>
 }
 
 function MenuLargeItem(props: MenuItemProps) {
    return <div className="jtd-menu-item-large" ref={props.onElementRef} {...menuItemProps(props)}>
-      <ItemRowRich {...props} variant={props.variant ?? "minimal"} onActivate={undefined} onSelect={undefined} content={undefined} tooling={undefined} />
+      <ItemRowRich {...props} variant={props.variant ?? "shaded"} onActivate={undefined} onSelect={undefined} content={undefined} tooling={undefined} />
    </div>
 }
 

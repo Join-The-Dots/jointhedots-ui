@@ -44,7 +44,7 @@ export type ToolingProps = LabelProps & {
    optional?: boolean
 }
 
-export type ItemVariant = "plain" | "minimal" | "outlined"
+export type ItemVariant = "flat" | "shaded" | "outlined"
 
 export type ItemTextOverflow = "wrap" | "truncate"
 
@@ -208,7 +208,7 @@ export function ItemIcon(item: LabelProps) {
 }
 
 function ItemRowClasses(item: ItemProps, base: string): string {
-   const classes = [base, item.variant || "plain"]
+   const classes = [base, item.variant || "flat"]
    if (item.textOverflow === "truncate") classes.push("truncate")
    if ((item.selected ?? 0) & LabelSelected.Enabled) classes.push("selected")
    if (item.current) classes.push("current")
